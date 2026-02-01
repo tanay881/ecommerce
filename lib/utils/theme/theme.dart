@@ -15,7 +15,7 @@ class UAppTheme {
   static ThemeData lightTheme = ThemeData(
     useMaterial3: true,
     brightness: Brightness.light,
-    fontFamily: '',
+    fontFamily: 'Poppins',
     primaryColor: UColors.primary,
     textTheme: UTextTheme.lightTextTheme,
     chipTheme: UChipTheme.lightChipTheme,
@@ -30,7 +30,7 @@ class UAppTheme {
   static ThemeData darkTheme = ThemeData(
     useMaterial3: true,
     brightness: Brightness.dark,
-    fontFamily: '',
+    fontFamily: 'Poppins',
     primaryColor: UColors.primary,
     textTheme: UTextTheme.darkTextTheme,
     chipTheme: UChipTheme.darkChipTheme,
