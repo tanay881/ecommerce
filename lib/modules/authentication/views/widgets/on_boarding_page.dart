@@ -1,4 +1,3 @@
-import 'package:ecommerce/utils/constants/sizes.dart';
 import 'package:ecommerce/utils/helpers/device_helpers.dart';
 import 'package:flutter/material.dart';
 import 'package:lottie/lottie.dart';
@@ -18,11 +17,7 @@ class OnBoardingPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsets.only(
-        right: USizes.defaultSpace,
-        left: USizes.defaultSpace,
-        top: UDeviceHelpers.getAppBarHeight(),
-      ),
+      padding: EdgeInsets.only(top: UDeviceHelpers.getAppBarHeight()),
       child: Column(
         children: [
           Lottie.asset(animation),
