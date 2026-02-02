@@ -1,4 +1,4 @@
-import 'package:ecommerce/modules/authentication/views/on_boarding_view.dart';
+import 'package:ecommerce/modules/authentication/views/onboarding/on_boarding_view.dart';
 import 'package:ecommerce/utils/theme/theme.dart';
 import 'package:flutter/material.dart';
 

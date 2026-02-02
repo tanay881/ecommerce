@@ -1,8 +1,8 @@
 import 'package:ecommerce/modules/authentication/controllers/onboarding/onboarding_controller.dart';
-import 'package:ecommerce/modules/authentication/views/widgets/on_boarding_next_button.dart';
-import 'package:ecommerce/modules/authentication/views/widgets/on_boarding_page.dart';
-import 'package:ecommerce/modules/authentication/views/widgets/on_boarding_skip_button.dart';
-import 'package:ecommerce/modules/authentication/views/widgets/on_boarding_smooth_indicator.dart';
+import 'package:ecommerce/modules/authentication/views/onboarding/widgets/on_boarding_next_button.dart';
+import 'package:ecommerce/modules/authentication/views/onboarding/widgets/on_boarding_page.dart';
+import 'package:ecommerce/modules/authentication/views/onboarding/widgets/on_boarding_skip_button.dart';
+import 'package:ecommerce/modules/authentication/views/onboarding/widgets/on_boarding_smooth_indicator.dart';
 import 'package:ecommerce/utils/constants/images.dart';
 import 'package:ecommerce/utils/constants/sizes.dart';
 import 'package:ecommerce/utils/constants/texts.dart';
